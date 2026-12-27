@@ -16,3 +16,7 @@ __pycache__/
 # Holds GRAFANA_AUTH -- a live Grafana admin password. Never commit it.
 relay.env
 relay.env.*
+
+# Mise local overrides / env
+mise.local.toml
+.env

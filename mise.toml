@@ -71,3 +71,7 @@ run = "python relay.py"
 [tasks.provision]
 description = "One-shot datasource + dashboard creation; needs GRAFANA_AUTH in relay.env"
 run = "docker compose --profile provision run --rm provisioner"
+
+[tasks.check]
+description = "Uniform check: lint + all three test suites"
+depends = ["lint", "test"]
